@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#e8e9ed" />
+    <title>Roblox</title>
+    <link rel="icon" href="data:," />
+    <link rel="preload" href="img/figma/wallpaper.png" as="image" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body data-mode="pc">
+    <div class="modes" role="group" aria-label="Режим управления">
+      <button type="button" data-mode="pc" aria-pressed="true">ПК</button>
+      <button type="button" data-mode="pad" aria-pressed="false">
+        Геймпад
+      </button>
+    </div>
+    <main id="stage">
+      <div id="mask">
+        <div id="device">
+          <div id="screen">
+            <div id="background" aria-hidden="true" inert></div>
+            <div id="page"></div>
+            <button id="clock" aria-label="Назад"></button>
+            <div id="overlay"></div>
+            <button id="indicator" aria-label="Домой"></button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="interaction.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
