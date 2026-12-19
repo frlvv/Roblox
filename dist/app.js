@@ -114,6 +114,7 @@ function go(screen, data = 0) {
   render("in", previous, source, source ? normalizedRect(source.getBoundingClientRect()) : null);
 }
 function back() {
+  if (gameplayVisible) return showPhone();
   if (deferNavigation(back)) return;
   if (editCb) return endEdit(false);
   if (closingSheet) {
@@ -128,6 +129,7 @@ function back() {
   render("back", previous, null, null, last[2]);
 }
 function home(skipMotion = false) {
+  if (gameplayVisible) return showPhone();
   if (deferNavigation(() => home(skipMotion))) return;
   endEdit(false);
   const previous = current;
@@ -344,6 +346,7 @@ input.onblur = () =>
   }, 150);
 
 function layout() {
+  if (gameplayVisible) return layoutGameplay();
   const view = visualViewport;
   const w = Math.min(
     view?.width || innerWidth,
@@ -483,8 +486,8 @@ views.home = () =>
       B(
         appTile(appSymbol(i), appColors[i], 72),
         () => {
-          if (app === "map") selected = route;
-          go(app);
+          if (app === "map") openMap(route);
+          else go(app);
         },
         "app",
         "--app-color:" + appColors[i],
@@ -810,7 +813,7 @@ views.map = () => {
         "</h2>" +
         (!r && p[3] !== p[0] ? "<small>" + p[0] + "</small>" : "") +
         "</div>" +
-        (r ? '<b class="route-distance">900 м</b>' : "") +
+        (r ? '<b class="route-distance">' + routeDistance(route) + " м</b>" : "") +
         "</div>" +
         (r
           ? '<div class="pair">' +
@@ -882,7 +885,7 @@ function attachMapGestures() {
   );
 }
 function hidePhone() {
-  home();
+  showGameplay(true);
 }
 let tasks = [
   [

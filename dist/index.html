@@ -18,6 +18,7 @@
       <button type="button" data-mode="pad" aria-pressed="false">
         Геймпад
       </button>
+      <button id="gameplay-toggle" type="button" aria-controls="gameplay" aria-pressed="false">Игра</button>
     </div>
     <main id="stage">
       <div id="mask">
@@ -32,7 +33,14 @@
         </div>
       </div>
     </main>
+    <section id="gameplay" aria-label="Игровая сцена" hidden>
+      <div id="gameplay-canvas">
+        <img class="gameplay-background" src="img/hud/game.png" alt="" width="748" height="345">
+        <div id="gameplay-minimap" role="group" aria-label="Мини-карта"></div>
+      </div>
+    </section>
     <script src="interaction.js"></script>
+    <script src="minimap.js"></script>
     <script src="app.js"></script>
   </body>
 </html>

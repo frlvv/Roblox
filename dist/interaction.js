@@ -416,8 +416,8 @@ function resizeModal(panel, height) {
   if (animation) animation.id = "sheet-size";
 }
 
-const focusScope = () => (editCb ? edit : modal ? overlay : page);
-const padControl = "button[data-act]:not(.back-command,.map-hit-area), input[data-search], input[data-price-action], #edit input, #edit button";
+const focusScope = () => (gameplayVisible ? scene : editCb ? edit : modal ? overlay : page);
+const padControl = "button[data-hud-pin], button[data-act]:not(.back-command,.map-hit-area), input[data-search], input[data-price-action], #edit input, #edit button";
 function canFocus(element, scope = focusScope()) {
   if (!element || !scope.contains(element) || !element.matches(padControl) ||
       element.matches(":disabled,[aria-disabled='true']") ||
@@ -486,7 +486,7 @@ function changeMode(value) {
   if (mode === value && document.body.dataset.mode === value && focused) return;
   mode = value;
   document.body.dataset.mode = value;
-  document.querySelectorAll(".modes button").forEach((button) => {
+  document.querySelectorAll(".modes button[data-mode]").forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.mode === value));
   });
   try {
@@ -529,7 +529,7 @@ function activateFocus() {
 function installControls() {
   const modes = document.querySelector(".modes");
   modes.addEventListener("pointerdown", (e) => {
-    if (e.target.closest("button")) e.preventDefault();
+    if (e.target.closest("button[data-mode]")) e.preventDefault();
   });
   modes.addEventListener("click", (e) => {
     if (e.target.matches("button[data-mode]"))
@@ -540,7 +540,7 @@ function installControls() {
   });
   screenEl.addEventListener("focusin", (e) => setFocus(e.target));
   document.addEventListener("keydown", (e) => {
-    if (modal && e.key === "Tab") {
+    if (!gameplayVisible && modal && e.key === "Tab") {
       const controls = focusables();
       e.preventDefault();
       if (!controls.length) return;

@@ -1,0 +1,18 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="16.6667" height="19.5992" viewBox="0 0 16.6667 19.5992" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="City hall" opacity="0.9">
+<path id="Pin" d="M8.85299 19.0157C8.58607 19.3493 8.0787 19.3492 7.81184 19.0156L5.8665 16.5836C5.73999 16.4254 5.54843 16.3333 5.3459 16.3333H4.33333C2.12419 16.3333 0.333333 14.5425 0.333333 12.3333V4.33333C0.333333 2.12419 2.12419 0.333333 4.33333 0.333333H12.3333C14.5425 0.333333 16.3333 2.12419 16.3333 4.33333V12.3333C16.3333 14.5425 14.5425 16.3333 12.3333 16.3333H11.3197C11.1172 16.3333 10.9257 16.4254 10.7992 16.5835L8.85299 19.0157Z" fill="#86DDFF" stroke-width="0.666667" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<g id="Icon" clip-path="url(#clip0_0_6)">
+<path id="Vector" d="M7.51288 10.7943V7.92248" stroke-width="1.10769" stroke-linecap="round" stroke-linejoin="round" stroke="#181818"/>
+<path id="Vector_2" d="M7.9721 4.31441C8.08459 4.25921 8.20823 4.23052 8.33354 4.23052C8.45884 4.23052 8.58248 4.25921 8.69497 4.31441L11.9114 5.89226C11.953 5.91267 11.9865 5.94659 12.0064 5.9885C12.0263 6.0304 12.0314 6.07781 12.0209 6.12299C12.0104 6.16816 11.9849 6.20844 11.9485 6.23725C11.9122 6.26605 11.8671 6.28168 11.8207 6.28159H4.84636C4.80001 6.28159 4.75502 6.26589 4.71874 6.23705C4.68245 6.20822 4.657 6.16794 4.64653 6.12279C4.63606 6.07763 4.64119 6.03027 4.66109 5.9884C4.68099 5.94654 4.71448 5.91265 4.7561 5.89226L7.9721 4.31441Z" stroke-width="1.10769" stroke-linecap="round" stroke-linejoin="round" stroke="#181818"/>
+<path id="Vector_3" d="M9.15351 10.7943V7.92248" stroke-width="1.10769" stroke-linecap="round" stroke-linejoin="round" stroke="#181818"/>
+<path id="Vector_4" d="M10.7952 10.7943V7.92248" stroke-width="1.10769" stroke-linecap="round" stroke-linejoin="round" stroke="#181818"/>
+<path id="Vector_5" d="M4.64123 12.4359H12.0258" stroke-width="1.10769" stroke-linecap="round" stroke-linejoin="round" stroke="#181818"/>
+<path id="Vector_6" d="M5.87114 10.7943V7.92248" stroke-width="1.10769" stroke-linecap="round" stroke-linejoin="round" stroke="#181818"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_6">
+<rect width="9.84615" height="9.84615" fill="white" transform="translate(3.41034 3.41034)"/>
+</clipPath>
+</defs>
+</svg>
