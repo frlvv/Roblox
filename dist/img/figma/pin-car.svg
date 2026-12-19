@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="27.0833" height="31.8495" viewBox="0 0 27.0833 31.8495" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="&#208;&#144;&#208;&#178;&#209;&#130;&#208;&#190;&#209;&#129;&#208;&#176;&#208;&#187;&#208;&#190;&#208;&#189;">
+<path id="Union" d="M14.3867 30.9012C13.953 31.4433 13.1285 31.4433 12.6948 30.9012L9.53295 26.9483C9.32736 26.6913 9.01609 26.5417 8.68696 26.5417H7.04167C3.45182 26.5417 0.541667 23.6315 0.541667 20.0417V7.04167C0.541667 3.45182 3.45182 0.541667 7.04167 0.541667H20.0417C23.6315 0.541667 26.5417 3.45182 26.5417 7.04167V20.0417C26.5417 23.6315 23.6315 26.5417 20.0417 26.5417H18.3953C18.0662 26.5417 17.755 26.6912 17.5494 26.9482L14.3867 30.9012Z" fill="#D6D0F9" stroke-width="1.08333" stroke-linecap="round" stroke-linejoin="round" stroke="black"/>
+<g id="car-front">
+<path id="Vector" d="M19.5417 10.875L18.2083 12.2083L17.2083 9.74167C17.114 9.48922 16.9454 9.27128 16.7248 9.11657C16.5041 8.96186 16.2418 8.87763 15.9723 8.875H11.1417C10.87 8.86876 10.6029 8.94567 10.3762 9.09544C10.1494 9.24521 9.97388 9.46068 9.873 9.713L8.875 12.2083L7.54167 10.875" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#181818"/>
+<path id="Vector_2" d="M10.2083 14.875H10.215" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#181818"/>
+<path id="Vector_3" d="M16.875 14.875H16.8817" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#181818"/>
+<path id="Vector_4" d="M8.875 12.2083H18.2083C18.9447 12.2083 19.5417 12.8053 19.5417 13.5417V16.2083C19.5417 16.9447 18.9447 17.5417 18.2083 17.5417H8.875C8.13862 17.5417 7.54167 16.9447 7.54167 16.2083V13.5417C7.54167 12.8053 8.13862 12.2083 8.875 12.2083Z" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#181818"/>
+<path id="Vector_5" d="M8.875 17.5417V18.875" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#181818"/>
+<path id="Vector_6" d="M18.2083 17.5417V18.875" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" stroke="#181818"/>
+</g>
+</g>
+</svg>
